@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.daniel99j.snowfall.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BlizzardSnowMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "FogMixin",
+    "SnowRendererMixin"
+  ]
+}
